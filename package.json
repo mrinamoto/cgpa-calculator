@@ -1,0 +1,25 @@
+{
+  "name": "cgpa-calculator-ann-noor-mrinmoy",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:math": "node tests/calculations.mjs",
+    "test": "npm run test:math && npm run test:audit",
+    "test:audit": "node tests/audit.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.27.0",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "react-is": "19.2.7",
+    "recharts": "3.10.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.0.4",
+    "vite": "8.2.1"
+  }
+}

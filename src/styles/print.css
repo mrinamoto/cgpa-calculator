@@ -1,0 +1,26 @@
+@media print {
+  @page { size:A4 portrait; margin:14mm; }
+  html,body { background:#fff!important; color:#111!important; }
+  body { margin:0!important; font-family:Arial,Helvetica,sans-serif!important; font-size:10pt; }
+  .no-print,.page-wrap,.modal-backdrop,.toast { display:none!important; }
+  .print-only.print-sheet { display:block!important; width:100%; max-width:none; color:#111; background:#fff; }
+  .print-header { border-bottom:2px solid #1c2b3a; padding-bottom:5mm; }
+  .print-sheet h1 { font-size:23pt; line-height:1.05; margin:0 0 2mm; letter-spacing:-.5px; }
+  .print-creator { margin:0 0 6mm; color:#444; font-size:10pt; }
+  .print-semester-meta { display:flex; align-items:flex-end; justify-content:space-between; gap:10mm; }
+  .print-semester-meta h2 { margin:0; font-size:15pt; }
+  .print-semester-meta p { margin:0; color:#555; }
+  .print-sheet table { width:100%; table-layout:fixed; border-collapse:collapse; margin-top:7mm; font-size:9.5pt; page-break-inside:auto; }
+  .print-sheet thead { display:table-header-group; }
+  .print-sheet tr { page-break-inside:avoid; page-break-after:auto; }
+  .print-sheet th,.print-sheet td { border:1px solid #b9c0c8; padding:6px; text-align:left; vertical-align:top; overflow-wrap:anywhere; }
+  .print-sheet th { background:#eef1f4!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; font-size:8.5pt; text-transform:uppercase; letter-spacing:.3px; }
+  .print-sheet th:first-child,.print-sheet td:first-child { width:38%; }
+  .print-sheet th:nth-child(2),.print-sheet td:nth-child(2) { width:12%; }
+  .print-sheet th:nth-child(3),.print-sheet td:nth-child(3) { width:13%; }
+  .print-sheet th:nth-child(4),.print-sheet td:nth-child(4) { width:17%; }
+  .print-sheet th:nth-child(5),.print-sheet td:nth-child(5) { width:20%; }
+  .print-summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2.5mm 10mm; margin-top:7mm; border-top:2px solid #222; padding-top:5mm; page-break-inside:avoid; }
+  .print-summary p { margin:0; padding:1mm 0; }
+  .generated { margin-top:8mm; color:#555; font-size:8.5pt; page-break-inside:avoid; }
+}
